@@ -1,0 +1,26 @@
+name: Feature request
+description: Propose a bounded Linux crash-capture capability
+title: "[Feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: What user-visible limitation should be addressed?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed behavior
+      description: Include privilege, resource, privacy, compatibility, and cleanup implications.
+    validations:
+      required: true
+  - type: textarea
+    id: validation
+    attributes:
+      label: Validation
+      description: Which real-process scenario would prove the behavior?
+    validations:
+      required: true

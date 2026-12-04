@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.o
+src/collector/clang-version.txt
+src/collector/libunresolved.so
+src/collector/probe
+src/collector/vmlinux.h
+src/collector/worker-alpha
+src/collector/worker-beta
+src/multithread/fixture
+src/multithread/limits.h
+src/multithread/loader
+src/multithread/vmlinux.h
+results/
+*.jsonl
